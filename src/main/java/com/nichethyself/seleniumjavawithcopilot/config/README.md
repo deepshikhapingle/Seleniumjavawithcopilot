@@ -1,0 +1,1 @@
+Configuration management classes for Selenium automation framework.

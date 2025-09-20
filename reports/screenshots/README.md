@@ -1,0 +1,1 @@
+Screenshots captured during test execution will be stored here.

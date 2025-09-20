@@ -1,0 +1,1 @@
+This directory will contain test execution reports (HTML, XML, etc.).
